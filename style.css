@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body ::-webkit-scrollbar{
+    display: none;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(120deg,orange,rgb(250, 115, 25),orange) ;
+    
+}
+nav{
+    position:fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+    padding: 0vw 10vw;
+    width:100%;
+    height: 10vh;
+    z-index: 5;
+    /* background-color: blue; */
+  
+}
+nav a{
+    text-decoration: none;  
+    font-size: 1vw;
+    color: black;
+
+}
+.cnt{
+    display: flex;
+    gap: 5vw;
+}
+.one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(120deg,orange,rgb(250, 115, 25),orange) ;
+    
+}
+
+   #fanta{
+       position: absolute;
+        width: 30%;
+        z-index: 2;
+    }
+    #or1{
+        position: absolute;
+        top: 10%;
+        left: 27%;
+        width: 20%;
+        z-index: 1;
+    }
+    #or2{
+        width: 25%;
+        position: absolute;
+        z-index: 3;
+        top: 70%;
+        left: 50%;
+    }
+    .one h1{
+        font-size: 20vw;
+        color: #fff;
+        position: absolute;
+        
+    }
+    .two{
+        width: 100%;
+        height: 100vh;
+    }
+    #lf1{
+        position: absolute;
+        width: 20%;
+        z-index: 4;
+        top: 5%;
+        left: 2%;
+    }
+    #lf2{
+        position: absolute;
+        top:5%;
+        right:5%;
+        width: 15%;
+        z-index: 5;
+        transform: rotate(90deg);
+    }
+    .two{
+        display: flex;
+        align-items: center;
+     
+    }
+    .l,.r{
+        display: flex;
+        align-items: left;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+        width: 50%;
+        height: 100%;
+         background-color: orangered;
+
+    }
+   .l svg{
+       margin-top: 30vh;
+      width: 70%;
+      transform: rotate(45deg);
+
+   }
+   .r h1{
+       color: #fff;
+       font-size: 5vw;
+
+   }
+   .r p{
+       color: #fff;
+       width: 70%;
+   }
+   .three{
+       position: relative;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       gap: 2vw;
+       width:100% ;
+       height: 100vh;
+       background-color: rgb(250, 92, 19);
+   }
+   .card{
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       flex-direction: column;
+       width: 25vw;
+       height: 60vh;
+       gap: 2vh;
+       background-color: rgba(255, 255, 255, 0.925);
+       border-radius: 20px;
+       border: solid 1px;
+       margin-top: 10vh;
+
+   }
+   .card h1{
+       font-size: 3vw;
+       margin-top: 40vh;
+       z-index: 1;
+   }
+   .card button{
+       padding: 1vw 2vw;
+       font-size: 1vw;
+       border-radius: 50px;
+       border: none;
+       background-color: orangered;
+       color: #fff;
+       z-index: 1;
+
+   }
+   #sprite{
+       /* margin-top: 30%; */
+      top: 8%;
+       position: absolute;
+       width: 30%;
+       z-index: 2;
+    
+   }
+   #cola{
+       position: absolute;
+       top:13% ;
+       width: 26%;
+   }
+   #leman{
+       position: absolute;
+       top: 4%;
+       left: 7%;
+       width: 15%;
+   }
+   #leman{
+    position: absolute;
+    top: 0 ;
+    left: 8%;
+    width: 15%;
+}
+   #leafe{
+       position: absolute;
+       top: 45%;
+        left: 20%;
+        width: 20%;
+        transform: rotate(90deg);
+        z-index: 1;
+        transition: all cubic-bezier(.19,1,0.2);
+   }
+    #leman2{
+       position: absolute;
+       top: 4%;
+       left: 80%;
+       width: 15%;
+   }
+   .four{
+    width: 100vw;
+    height: 10vh;
+     background-color: orangered;
+       color: #fff;
+    
+   }
